@@ -1,0 +1,30 @@
+@media(width>1440px) {
+
+
+    .mobile {
+        display: none;
+
+    }
+
+    .desktop {
+        display: inline-block;
+
+    }
+
+    a {
+        text-decoration: none;
+        color: white;
+        cursor: pointer;
+
+    }
+
+    a:active {
+        color: #00FFF8;
+    }
+
+    header:active {
+        cursor: pointer;
+        background-image: url(./assets/Card\ Content.svg);
+        transition: 0.5s ease-in-out
+    }
+}
